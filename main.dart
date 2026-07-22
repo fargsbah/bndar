@@ -7,7 +7,7 @@ void main() {
   paymethod.pay(10.0);
 }
 
-abstract class paymentMethod {
+abstract class payhmentMethod {
   bool pay(double amount);
 }
 
